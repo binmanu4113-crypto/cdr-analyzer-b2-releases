@@ -1,15 +1,18 @@
 {
- "version": "0.4.1",
+ "version": "0.5.0",
  "date": "12/12/2569",
  "notes": [
-  "ทดสอบระบบอัปเดตอัตโนมัติ (การใช้งานเหมือน 0.4.0 ทุกอย่าง)"
+  "หน้านำเข้าข้อมูลแบบใหม่: แถวละ 1 หมายเลข ใส่ VOICE / DATA / PDF ทร.14 / ชื่อ-สกุล ได้ในหน้าเดียว",
+  "ค้นชื่อ-สกุลจากบุคคลที่เคยนำเข้าในคดีอื่น แล้วผูกกับหมายเลขได้",
+  "หลังบันทึก ติ๊กหมายเลขที่เพิ่งนำเข้าไว้ให้ กดวิเคราะห์รวมได้ทันที",
+  "ปุ่มย้อนกลับ / ไปหน้า / หน้าคดี บนแถบด้านบนทุกหน้า"
  ],
- "file": "CDR_Analyzer_B2_Setup_0.4.1.exe",
+ "file": "CDR_Analyzer_B2_Setup_0.5.0.exe",
  "parts": [
-  "v0.4.1/CDR_Analyzer_B2_Setup_0.4.1.exe.part0",
-  "v0.4.1/CDR_Analyzer_B2_Setup_0.4.1.exe.part1",
-  "v0.4.1/CDR_Analyzer_B2_Setup_0.4.1.exe.part2"
+  "v0.5.0/CDR_Analyzer_B2_Setup_0.5.0.exe.part0",
+  "v0.5.0/CDR_Analyzer_B2_Setup_0.5.0.exe.part1",
+  "v0.5.0/CDR_Analyzer_B2_Setup_0.5.0.exe.part2"
  ],
- "sha256": "768e13c6ffe07a60a93d5412dbe64766f5188e87e78cfc2b3b58e850014b77ff",
- "size": 99849162
+ "sha256": "e6ec20bdb56dc66bca9c13bb672f33b45178ec6065fb1c0cfe0ad39bdd71ac6c",
+ "size": 99888605
 }
