@@ -1,15 +1,15 @@
 {
- "version": "0.7.1",
+ "version": "0.7.2",
  "date": "12/12/2569",
  "notes": [
-  "แก้โปรแกรมค้างตอนสลับแท็บที่มีตารางข้อมูลการโทรขนาดใหญ่"
+  "เปิดหน้าวิเคราะห์เร็วขึ้น (ไฮไลต์และปุ่ม ทร.14 ทำเฉพาะตารางที่วาดใหม่)"
  ],
- "file": "CDR_Analyzer_B2_Setup_0.7.1.exe",
+ "file": "CDR_Analyzer_B2_Setup_0.7.2.exe",
  "parts": [
-  "v0.7.1/CDR_Analyzer_B2_Setup_0.7.1.exe.part0",
-  "v0.7.1/CDR_Analyzer_B2_Setup_0.7.1.exe.part1",
-  "v0.7.1/CDR_Analyzer_B2_Setup_0.7.1.exe.part2"
+  "v0.7.2/CDR_Analyzer_B2_Setup_0.7.2.exe.part0",
+  "v0.7.2/CDR_Analyzer_B2_Setup_0.7.2.exe.part1",
+  "v0.7.2/CDR_Analyzer_B2_Setup_0.7.2.exe.part2"
  ],
- "sha256": "1b7e7aae1d81fef4b793ddede7bb1493637005ae7613688b835dedb96aa556eb",
- "size": 99804337
+ "sha256": "4603d478850a8a2fce1e4968dfcea72fe51376537e96f915500f50f2f803fdaa",
+ "size": 99860002
 }
