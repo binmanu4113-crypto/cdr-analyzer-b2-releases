@@ -1,15 +1,16 @@
 {
- "version": "0.7.5",
+ "version": "0.7.6",
  "date": "12/12/2569",
  "notes": [
-  "แก้หน้าจอค้าง: วาดหน้าจอด้วย CPU แทนการ์ดจอ (บางเครื่องการ์ดจอหยุดวาดภาพ ทั้งที่โปรแกรมยังทำงาน)"
+  "ตัวเฝ้าดูจุดค้าง: บันทึกลง diag.log ว่าโปรแกรมค้างที่ขั้นตอนไหน (ไม่มีข้อมูลคดี)",
+  "เปิดโปรแกรมซ้ำจะไปที่หน้าต่างเดิม ไม่เปิดหน้าต่างที่สอง"
  ],
- "file": "CDR_Analyzer_B2_Setup_0.7.5.exe",
+ "file": "CDR_Analyzer_B2_Setup_0.7.6.exe",
  "parts": [
-  "v0.7.5/CDR_Analyzer_B2_Setup_0.7.5.exe.part0",
-  "v0.7.5/CDR_Analyzer_B2_Setup_0.7.5.exe.part1",
-  "v0.7.5/CDR_Analyzer_B2_Setup_0.7.5.exe.part2"
+  "v0.7.6/CDR_Analyzer_B2_Setup_0.7.6.exe.part0",
+  "v0.7.6/CDR_Analyzer_B2_Setup_0.7.6.exe.part1",
+  "v0.7.6/CDR_Analyzer_B2_Setup_0.7.6.exe.part2"
  ],
- "sha256": "90c6b882cd712482cc812dada27e16d4aa9914149732c7aa2ce31b7115463d95",
- "size": 99825244
+ "sha256": "10f07b7e6a5b5f80eaeab54034b2357e30b729e0b636f04b7ff338e59e2b27c1",
+ "size": 99822481
 }
