@@ -1,15 +1,15 @@
 {
- "version": "0.7.7",
+ "version": "0.7.8",
  "date": "12/12/2569",
  "notes": [
-  "แก้โปรแกรมค้างตอนสลับหน้า: ปิดการส่งรายการหน้าจอให้โปรแกรมอื่นที่อ่านหน้าจอ"
+  "แก้โปรแกรมค้างเองหลังเปิดเครือข่าย: เซฟรูป ทร.14 ลงโฟลเดอร์แบบเบื้องหลัง (โฟลเดอร์บน OneDrive/ไดรฟ์ที่ช้าไม่ทำให้ค้างอีก)"
  ],
- "file": "CDR_Analyzer_B2_Setup_0.7.7.exe",
+ "file": "CDR_Analyzer_B2_Setup_0.7.8.exe",
  "parts": [
-  "v0.7.7/CDR_Analyzer_B2_Setup_0.7.7.exe.part0",
-  "v0.7.7/CDR_Analyzer_B2_Setup_0.7.7.exe.part1",
-  "v0.7.7/CDR_Analyzer_B2_Setup_0.7.7.exe.part2"
+  "v0.7.8/CDR_Analyzer_B2_Setup_0.7.8.exe.part0",
+  "v0.7.8/CDR_Analyzer_B2_Setup_0.7.8.exe.part1",
+  "v0.7.8/CDR_Analyzer_B2_Setup_0.7.8.exe.part2"
  ],
- "sha256": "bf3b8c3feb87179de797b4d01e8ca779c7b3abdae3a4698fecfb15b7a0317f31",
- "size": 99825198
+ "sha256": "cb813fd9ab4194b40462c35ae67c1bd5372a37ce6cbed980980ba5a05ad92be1",
+ "size": 99828236
 }
