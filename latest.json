@@ -1,15 +1,15 @@
 {
- "version": "0.7.8",
+ "version": "0.7.9",
  "date": "12/12/2569",
  "notes": [
-  "แก้โปรแกรมค้างเองหลังเปิดเครือข่าย: เซฟรูป ทร.14 ลงโฟลเดอร์แบบเบื้องหลัง (โฟลเดอร์บน OneDrive/ไดรฟ์ที่ช้าไม่ทำให้ค้างอีก)"
+  "เปิดเครือข่ายเร็วขึ้น: เก็บผลอ่านไฟล์ CDR ไว้ในถัง (เข้ารหัส) ครั้งถัดไปเปิดในราว 1–2 วินาที"
  ],
- "file": "CDR_Analyzer_B2_Setup_0.7.8.exe",
+ "file": "CDR_Analyzer_B2_Setup_0.7.9.exe",
  "parts": [
-  "v0.7.8/CDR_Analyzer_B2_Setup_0.7.8.exe.part0",
-  "v0.7.8/CDR_Analyzer_B2_Setup_0.7.8.exe.part1",
-  "v0.7.8/CDR_Analyzer_B2_Setup_0.7.8.exe.part2"
+  "v0.7.9/CDR_Analyzer_B2_Setup_0.7.9.exe.part0",
+  "v0.7.9/CDR_Analyzer_B2_Setup_0.7.9.exe.part1",
+  "v0.7.9/CDR_Analyzer_B2_Setup_0.7.9.exe.part2"
  ],
- "sha256": "cb813fd9ab4194b40462c35ae67c1bd5372a37ce6cbed980980ba5a05ad92be1",
- "size": 99828236
+ "sha256": "93b7da26e643f08dad6bdc195af8f6efe6109442be50b576e2d3ff4e74cc62fe",
+ "size": 99862324
 }
