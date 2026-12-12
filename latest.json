@@ -1,0 +1,15 @@
+{
+ "version": "0.4.0",
+ "date": "12/12/2569",
+ "notes": [
+  "เพิ่มระบบอัปเดตอัตโนมัติ: เช็กทุกครั้งที่เปิดโปรแกรม และปุ่มตรวจหาอัปเดตในหน้าตั้งค่า"
+ ],
+ "file": "CDR_Analyzer_B2_Setup_0.4.0.exe",
+ "parts": [
+  "v0.4.0/CDR_Analyzer_B2_Setup_0.4.0.exe.part0",
+  "v0.4.0/CDR_Analyzer_B2_Setup_0.4.0.exe.part1",
+  "v0.4.0/CDR_Analyzer_B2_Setup_0.4.0.exe.part2"
+ ],
+ "sha256": "749a251609dc7b7dc91247a962ad46f4e142f080ce4bd10f71f20db465c083b3",
+ "size": 99879346
+}
