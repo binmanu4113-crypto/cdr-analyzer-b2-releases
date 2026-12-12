@@ -1,15 +1,15 @@
 {
- "version": "0.7.2",
+ "version": "0.7.3",
  "date": "12/12/2569",
  "notes": [
-  "เปิดหน้าวิเคราะห์เร็วขึ้น (ไฮไลต์และปุ่ม ทร.14 ทำเฉพาะตารางที่วาดใหม่)"
+  "ตารางข้อมูลการโทรแสดงทีละ 1,000 แถว เปิดหน้าวิเคราะห์และสลับแท็บเร็วขึ้นมาก"
  ],
- "file": "CDR_Analyzer_B2_Setup_0.7.2.exe",
+ "file": "CDR_Analyzer_B2_Setup_0.7.3.exe",
  "parts": [
-  "v0.7.2/CDR_Analyzer_B2_Setup_0.7.2.exe.part0",
-  "v0.7.2/CDR_Analyzer_B2_Setup_0.7.2.exe.part1",
-  "v0.7.2/CDR_Analyzer_B2_Setup_0.7.2.exe.part2"
+  "v0.7.3/CDR_Analyzer_B2_Setup_0.7.3.exe.part0",
+  "v0.7.3/CDR_Analyzer_B2_Setup_0.7.3.exe.part1",
+  "v0.7.3/CDR_Analyzer_B2_Setup_0.7.3.exe.part2"
  ],
- "sha256": "4603d478850a8a2fce1e4968dfcea72fe51376537e96f915500f50f2f803fdaa",
- "size": 99860002
+ "sha256": "b93128cf123757bde2910441adeaecb72d61ccb1c772b0556e11dd0adec68ad0",
+ "size": 99802665
 }
