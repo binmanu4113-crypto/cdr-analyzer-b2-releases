@@ -1,16 +1,15 @@
 {
- "version": "0.7.6",
+ "version": "0.7.7",
  "date": "12/12/2569",
  "notes": [
-  "ตัวเฝ้าดูจุดค้าง: บันทึกลง diag.log ว่าโปรแกรมค้างที่ขั้นตอนไหน (ไม่มีข้อมูลคดี)",
-  "เปิดโปรแกรมซ้ำจะไปที่หน้าต่างเดิม ไม่เปิดหน้าต่างที่สอง"
+  "แก้โปรแกรมค้างตอนสลับหน้า: ปิดการส่งรายการหน้าจอให้โปรแกรมอื่นที่อ่านหน้าจอ"
  ],
- "file": "CDR_Analyzer_B2_Setup_0.7.6.exe",
+ "file": "CDR_Analyzer_B2_Setup_0.7.7.exe",
  "parts": [
-  "v0.7.6/CDR_Analyzer_B2_Setup_0.7.6.exe.part0",
-  "v0.7.6/CDR_Analyzer_B2_Setup_0.7.6.exe.part1",
-  "v0.7.6/CDR_Analyzer_B2_Setup_0.7.6.exe.part2"
+  "v0.7.7/CDR_Analyzer_B2_Setup_0.7.7.exe.part0",
+  "v0.7.7/CDR_Analyzer_B2_Setup_0.7.7.exe.part1",
+  "v0.7.7/CDR_Analyzer_B2_Setup_0.7.7.exe.part2"
  ],
- "sha256": "10f07b7e6a5b5f80eaeab54034b2357e30b729e0b636f04b7ff338e59e2b27c1",
- "size": 99822481
+ "sha256": "bf3b8c3feb87179de797b4d01e8ca779c7b3abdae3a4698fecfb15b7a0317f31",
+ "size": 99825198
 }
