@@ -1,15 +1,16 @@
 {
- "version": "0.7.9",
- "date": "12/12/2569",
+ "version": "0.8.0",
+ "date": "13/12/2569",
  "notes": [
-  "เปิดเครือข่ายเร็วขึ้น: เก็บผลอ่านไฟล์ CDR ไว้ในถัง (เข้ารหัส) ครั้งถัดไปเปิดในราว 1–2 วินาที"
+  "นำเข้าหลายหมายเลขพร้อมกันเร็วขึ้น: อ่านไฟล์ Excel ครั้งเดียว",
+  "มีกล่อง 'กำลังทำงาน' แสดงระหว่างอ่านไฟล์ ตรวจไฟล์ และบันทึก จะได้รู้ว่าโปรแกรมไม่ได้ค้าง"
  ],
- "file": "CDR_Analyzer_B2_Setup_0.7.9.exe",
+ "file": "CDR_Analyzer_B2_Setup_0.8.0.exe",
  "parts": [
-  "v0.7.9/CDR_Analyzer_B2_Setup_0.7.9.exe.part0",
-  "v0.7.9/CDR_Analyzer_B2_Setup_0.7.9.exe.part1",
-  "v0.7.9/CDR_Analyzer_B2_Setup_0.7.9.exe.part2"
+  "v0.8.0/CDR_Analyzer_B2_Setup_0.8.0.exe.part0",
+  "v0.8.0/CDR_Analyzer_B2_Setup_0.8.0.exe.part1",
+  "v0.8.0/CDR_Analyzer_B2_Setup_0.8.0.exe.part2"
  ],
- "sha256": "93b7da26e643f08dad6bdc195af8f6efe6109442be50b576e2d3ff4e74cc62fe",
- "size": 99862324
+ "sha256": "587a68a576e6cdfda74ddf6bd0efe9cdcc05e4337084c6e7d0ba29f741fc8c48",
+ "size": 99825232
 }
