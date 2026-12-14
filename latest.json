@@ -1,15 +1,18 @@
 {
- "version": "0.9.3",
+ "version": "0.9.4",
  "date": "14/12/2569",
  "notes": [
-  "เคสการจับกุม: หน้าเคส สถานที่+พิกัด+รูป, ทร.14, รถจาก CRIME, ข้อมูลผู้ต้องหา (บัญชี/Line/Facebook/แอป/รูป), บุคคลที่เกี่ยวข้อง, PowerPoint สรุป 1 สไลด์ + ข้อมูลคดีทั้งหมด, สร้างผังเครือข่าย i2 (.anx)"
+  "คลีนข้อความผลค้นหมายเลข (AIS / True / DTAC / พัสดุ) ลงข้อมูลเพิ่มเติมของบุคคล",
+  "การ์ด Line / Facebook / แอปอื่น: ลิงก์โปรไฟล์ คัดลอกเบอร์ แคปจอ วางภาพ และอ่านข้อความจากภาพให้เอง",
+  "กดเลข IMEI ดูหมายเลขในถังที่ใช้เครื่องเดียวกัน และการ์ดสรุปหมายเลข",
+  "ชุดสีไฮไลต์ใหม่ • ปุ่มส่งออก Excel ผัง i2 • ตัดคอลัมน์ติดต่อได้ใน MOC/MTC"
  ],
- "file": "CDR_Analyzer_B2_Setup_0.9.3.exe",
+ "file": "CDR_Analyzer_B2_Setup_0.9.4.exe",
  "parts": [
-  "v0.9.3/CDR_Analyzer_B2_Setup_0.9.3.exe.part0",
-  "v0.9.3/CDR_Analyzer_B2_Setup_0.9.3.exe.part1",
-  "v0.9.3/CDR_Analyzer_B2_Setup_0.9.3.exe.part2"
+  "v0.9.4/CDR_Analyzer_B2_Setup_0.9.4.exe.part0",
+  "v0.9.4/CDR_Analyzer_B2_Setup_0.9.4.exe.part1",
+  "v0.9.4/CDR_Analyzer_B2_Setup_0.9.4.exe.part2"
  ],
- "sha256": "11142615c70e8eaff24b9c5649afebd238a4726cb5c66dea9bd01e34f865a826",
- "size": 99885310
+ "sha256": "5137783ef2ab3a3bbe7b54e8f20219b3cfd68c43b4e5d663d13dc0a5f7e51d48",
+ "size": 105363862
 }
