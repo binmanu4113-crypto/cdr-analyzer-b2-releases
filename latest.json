@@ -1,16 +1,15 @@
 {
- "version": "0.9.6",
+ "version": "0.9.7",
  "date": "15/12/2569",
  "notes": [
-  "อ่านบันทึกการตรวจยึดได้ (วันเวลา สถานที่ หน่วย และของกลาง) และรายการที่ Word ใส่เลขลำดับอัตโนมัติ",
-  "เคสการจับกุม: ปุ่ม 📁 ส่งออกข้อมูลเคส สร้างโฟลเดอร์ของเคส พร้อม PowerPoint ผังเครือข่าย รูปภาพ และ Excel บุคคล/บัญชี/หมายเลข และถามหลังกดบันทึก"
+  "โทรศัพท์ที่ยึดได้: เมนู 🖼️ อ่านจากภาพ (เลือกไฟล์ หรือ Ctrl+V) และ ✂️ แคปหน้าจอ อ่านเบอร์ IMEI และรุ่น แล้วให้ตรวจก่อนใส่ (ไม่เก็บภาพ)"
  ],
- "file": "CDR_Analyzer_B2_Setup_0.9.6.exe",
+ "file": "CDR_Analyzer_B2_Setup_0.9.7.exe",
  "parts": [
-  "v0.9.6/CDR_Analyzer_B2_Setup_0.9.6.exe.part0",
-  "v0.9.6/CDR_Analyzer_B2_Setup_0.9.6.exe.part1",
-  "v0.9.6/CDR_Analyzer_B2_Setup_0.9.6.exe.part2"
+  "v0.9.7/CDR_Analyzer_B2_Setup_0.9.7.exe.part0",
+  "v0.9.7/CDR_Analyzer_B2_Setup_0.9.7.exe.part1",
+  "v0.9.7/CDR_Analyzer_B2_Setup_0.9.7.exe.part2"
  ],
- "sha256": "cf407c6c03f49b716bfc38628c4bb7b78f34869723b5f69e476eea3eaa395e49",
- "size": 105334452
+ "sha256": "c92ba5e73167b65173130652748b58758090aa97dacbbae2d9ffb5d199afddfa",
+ "size": 105352080
 }
