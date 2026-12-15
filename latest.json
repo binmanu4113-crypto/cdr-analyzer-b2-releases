@@ -1,18 +1,15 @@
 {
- "version": "1.0.4",
+ "version": "1.0.5",
  "date": "15/12/2569",
  "notes": [
-  "ผังเครือข่าย: เลือก มีเส้น / ไม่มีเส้น · ตัวอักษร 14 / 10 / 18 · บันทึกผังลงโฟลเดอร์เคส",
-  "กระดานจัดผัง: ลากกล่อง วาดเส้น ติกไม่เอาเข้าผัง",
-  "ส่งออก PowerPoint ผัง 1 สไลด์ (และในชุดข้อมูลคดีทั้งหมด)",
-  "คลังรูปแบบผัง (เข้ารหัส ไม่มีชื่อ)"
+  "เคสการจับกุม: หมายเลขในข้อ 5 (โทรศัพท์ที่ยึดได้) ขึ้นในข้อ 3 ของผู้ต้องหาอัตโนมัติ พร้อมซิม 2 และค่าย"
  ],
- "file": "CDR_Analyzer_B2_Setup_1.0.4.exe",
+ "file": "CDR_Analyzer_B2_Setup_1.0.5.exe",
  "parts": [
-  "v1.0.4/CDR_Analyzer_B2_Setup_1.0.4.exe.part0",
-  "v1.0.4/CDR_Analyzer_B2_Setup_1.0.4.exe.part1",
-  "v1.0.4/CDR_Analyzer_B2_Setup_1.0.4.exe.part2"
+  "v1.0.5/CDR_Analyzer_B2_Setup_1.0.5.exe.part0",
+  "v1.0.5/CDR_Analyzer_B2_Setup_1.0.5.exe.part1",
+  "v1.0.5/CDR_Analyzer_B2_Setup_1.0.5.exe.part2"
  ],
- "sha256": "3dfdb96f3ee5841a9707329836211ff911f5d457563b0fd5ad683ca9a9f400de",
- "size": 105352571
+ "sha256": "d89c916dd78f01bb9fd66680eae9799c2d03350296fbaaaa5e7657c83124b792",
+ "size": 105355174
 }
