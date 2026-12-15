@@ -1,16 +1,16 @@
 {
- "version": "1.0.2",
+ "version": "1.0.3",
  "date": "15/12/2569",
  "notes": [
-  "เลือกค่ายมือถือ (AIS / True / dtac / NT / ซิมต่างประเทศ) ต่อท้ายทุกเบอร์ของผู้ต้องหา และหมายเลข / หมายเลข 2 ของโทรศัพท์ที่ยึดได้",
-  "ค่ายแสดงในป้าย 📱 ใต้ผู้ต้องหา, PowerPoint, ผัง i2 และ Excel หมายเลขโทรศัพท์"
+  "ผัง i2: ตัดกรอบสีเทารอบทีมออก (ป้ายชื่อทีมสีเหลืองยังอยู่)",
+  "หน้าต่าง ทร.14: ปุ่ม 🗑 ลบ ทร.14 ทั้งหมายเลขอื่นและเบอร์หลัก ลบแล้วใส่ใหม่ได้ (เลือกลบข้อมูลเพิ่มเติมด้วยได้)"
  ],
- "file": "CDR_Analyzer_B2_Setup_1.0.2.exe",
+ "file": "CDR_Analyzer_B2_Setup_1.0.3.exe",
  "parts": [
-  "v1.0.2/CDR_Analyzer_B2_Setup_1.0.2.exe.part0",
-  "v1.0.2/CDR_Analyzer_B2_Setup_1.0.2.exe.part1",
-  "v1.0.2/CDR_Analyzer_B2_Setup_1.0.2.exe.part2"
+  "v1.0.3/CDR_Analyzer_B2_Setup_1.0.3.exe.part0",
+  "v1.0.3/CDR_Analyzer_B2_Setup_1.0.3.exe.part1",
+  "v1.0.3/CDR_Analyzer_B2_Setup_1.0.3.exe.part2"
  ],
- "sha256": "6216b8ed248f2522f49f72859c3fabc2d4b38d5958fd0a803444303c90ed202e",
- "size": 105337857
+ "sha256": "4a638392b096c2c69e091e4a115583f7dbda012c33ba4b8fbd2b1391eed04d0c",
+ "size": 105345958
 }
