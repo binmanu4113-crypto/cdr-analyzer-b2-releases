@@ -1,16 +1,16 @@
 {
- "version": "1.0.6",
- "date": "15/12/2569",
+ "version": "1.0.7",
+ "date": "16/12/2569",
  "notes": [
-  "ข้อมูลเพิ่มเติม 📱 โทรศัพท์: เพิ่มหมายเลข 2 (ซิม 2) ใช้ได้ทั้งค้นหาในถัง ผัง i2 Excel PowerPoint",
-  "เลือกค่ายมือถือเป็นดรอปดาวน์ทุกหน้า (ข้อ 3 ข้อ 5 ข้อมูลเพิ่มเติม)"
+  "กระดานจัดผัง: เริ่มแบบไม่มีเส้นอัตโนมัติ ลากเส้นจากคนหรือไอคอนไปหาอะไรก็ได้",
+  "เส้นมีปุ่มคำที่ใช้บ่อย และเลือกรูปเส้น ตรง / หักฉาก / ลากจุดหักเอง ส่งออก .anx และ PowerPoint ตามกระดาน"
  ],
- "file": "CDR_Analyzer_B2_Setup_1.0.6.exe",
+ "file": "CDR_Analyzer_B2_Setup_1.0.7.exe",
  "parts": [
-  "v1.0.6/CDR_Analyzer_B2_Setup_1.0.6.exe.part0",
-  "v1.0.6/CDR_Analyzer_B2_Setup_1.0.6.exe.part1",
-  "v1.0.6/CDR_Analyzer_B2_Setup_1.0.6.exe.part2"
+  "v1.0.7/CDR_Analyzer_B2_Setup_1.0.7.exe.part0",
+  "v1.0.7/CDR_Analyzer_B2_Setup_1.0.7.exe.part1",
+  "v1.0.7/CDR_Analyzer_B2_Setup_1.0.7.exe.part2"
  ],
- "sha256": "a457cd4a267b72829d5b10a2e91d6e5e91d60d738c1ecf84a10801c3b159ead1",
- "size": 105359531
+ "sha256": "c15219f19387511a606521e12d4890b332ac22414ef66e68a8191561cc56ed1f",
+ "size": 105361761
 }
