@@ -1,16 +1,16 @@
 {
- "version": "1.0.10",
+ "version": "1.0.11",
  "date": "16/12/2569",
  "notes": [
-  "ข้อ 8 การขยายผล: บุคคล บัญชี เบอร์ รถ ลิงก์ข้ามเคส",
-  "ส่งออก Excel เพิ่มไฟล์รถ และรวมเบอร์ บัญชี รถจากข้อ 8"
+  "หน้าเคส: กดเมนูข้อไหนแสดงเฉพาะข้อนั้น",
+  "ข้อ 8 การขยายผล ส่งออก Excel เพิ่มไฟล์รถ"
  ],
- "file": "CDR_Analyzer_B2_Setup_1.0.10.exe",
+ "file": "CDR_Analyzer_B2_Setup_1.0.11.exe",
  "parts": [
-  "v1.0.10/CDR_Analyzer_B2_Setup_1.0.10.exe.part0",
-  "v1.0.10/CDR_Analyzer_B2_Setup_1.0.10.exe.part1",
-  "v1.0.10/CDR_Analyzer_B2_Setup_1.0.10.exe.part2"
+  "v1.0.11/CDR_Analyzer_B2_Setup_1.0.11.exe.part0",
+  "v1.0.11/CDR_Analyzer_B2_Setup_1.0.11.exe.part1",
+  "v1.0.11/CDR_Analyzer_B2_Setup_1.0.11.exe.part2"
  ],
- "sha256": "a802ada48661427ba969f8ed9a990a5a7188cdc5bbf92bad0af095b156bb4094",
- "size": 105403726
+ "sha256": "36e46c180262ceffdc79c80d9520d49376edc1b862a1c157334a3b8f5817f403",
+ "size": 105410825
 }
