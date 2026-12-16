@@ -1,16 +1,16 @@
 {
- "version": "1.0.9",
+ "version": "1.0.10",
  "date": "16/12/2569",
  "notes": [
-  "เคสการจับกุม: เมนูข้างสีน้ำเงินเข้ม เลข 1-8 กดข้ามได้",
-  "ข้อ 3 ผู้ต้องหาเป็นการ์ดสองคอลัมน์ มีอายุและที่อยู่"
+  "ข้อ 8 การขยายผล: บุคคล บัญชี เบอร์ รถ ลิงก์ข้ามเคส",
+  "ส่งออก Excel เพิ่มไฟล์รถ และรวมเบอร์ บัญชี รถจากข้อ 8"
  ],
- "file": "CDR_Analyzer_B2_Setup_1.0.9.exe",
+ "file": "CDR_Analyzer_B2_Setup_1.0.10.exe",
  "parts": [
-  "v1.0.9/CDR_Analyzer_B2_Setup_1.0.9.exe.part0",
-  "v1.0.9/CDR_Analyzer_B2_Setup_1.0.9.exe.part1",
-  "v1.0.9/CDR_Analyzer_B2_Setup_1.0.9.exe.part2"
+  "v1.0.10/CDR_Analyzer_B2_Setup_1.0.10.exe.part0",
+  "v1.0.10/CDR_Analyzer_B2_Setup_1.0.10.exe.part1",
+  "v1.0.10/CDR_Analyzer_B2_Setup_1.0.10.exe.part2"
  ],
- "sha256": "296c84aaef349c120cc625762574c546f0ca082104bd65e8364efff584addd1a",
- "size": 105349007
+ "sha256": "a802ada48661427ba969f8ed9a990a5a7188cdc5bbf92bad0af095b156bb4094",
+ "size": 105403726
 }
