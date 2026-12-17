@@ -1,16 +1,17 @@
 {
- "version": "1.0.11",
- "date": "16/12/2569",
+ "version": "1.0.12",
+ "date": "17/12/2569",
  "notes": [
-  "หน้าเคส: กดเมนูข้อไหนแสดงเฉพาะข้อนั้น",
-  "ข้อ 8 การขยายผล ส่งออก Excel เพิ่มไฟล์รถ"
+  "ข้อ 8 การขยายผลแบบใหม่ 8.1–8.4 และคลีนข้อความผลค้นหมายเลข",
+  "ข้อมูลรถ: เก็บรถลงถัง ผู้ใช้หลายคน นำเข้า Excel ด่านตรวจ",
+  "ค้นรถในหน้าค้นหา (ทะเบียน จังหวัด ยี่ห้อ รุ่น สี)"
  ],
- "file": "CDR_Analyzer_B2_Setup_1.0.11.exe",
+ "file": "CDR_Analyzer_B2_Setup_1.0.12.exe",
  "parts": [
-  "v1.0.11/CDR_Analyzer_B2_Setup_1.0.11.exe.part0",
-  "v1.0.11/CDR_Analyzer_B2_Setup_1.0.11.exe.part1",
-  "v1.0.11/CDR_Analyzer_B2_Setup_1.0.11.exe.part2"
+  "v1.0.12/CDR_Analyzer_B2_Setup_1.0.12.exe.part0",
+  "v1.0.12/CDR_Analyzer_B2_Setup_1.0.12.exe.part1",
+  "v1.0.12/CDR_Analyzer_B2_Setup_1.0.12.exe.part2"
  ],
- "sha256": "36e46c180262ceffdc79c80d9520d49376edc1b862a1c157334a3b8f5817f403",
- "size": 105410825
+ "sha256": "8cf4ae86c45fdca8780a07aae220b364d71f86c8467ce13fc710b7b1dca63e0b",
+ "size": 105371458
 }
