@@ -1,16 +1,15 @@
 {
- "version": "1.0.15",
+ "version": "1.0.16",
  "date": "18/12/2569",
  "notes": [
-  "คลีนข้อความบอท: อ่านส่วน [---พร้อมเพย์---] ได้ ใส่ชื่อที่ผูกในช่อง PromptPay",
-  "คลีนข้อความบอท: พัสดุแบบ [ ผู้ส่ง ] ใส่ชื่อผู้ส่งและที่อยู่ในช่องพัสดุ"
+  "เพิ่มปุ่ม ✂ แคป ทร.14: แคปหน้าจอทะเบียนราษฎร์แล้วอ่านข้อมูลอัตโนมัติ พร้อมหน้าตรวจก่อนใส่"
  ],
- "file": "CDR_Analyzer_B2_Setup_1.0.15.exe",
+ "file": "CDR_Analyzer_B2_Setup_1.0.16.exe",
  "parts": [
-  "v1.0.15/CDR_Analyzer_B2_Setup_1.0.15.exe.part0",
-  "v1.0.15/CDR_Analyzer_B2_Setup_1.0.15.exe.part1",
-  "v1.0.15/CDR_Analyzer_B2_Setup_1.0.15.exe.part2"
+  "v1.0.16/CDR_Analyzer_B2_Setup_1.0.16.exe.part0",
+  "v1.0.16/CDR_Analyzer_B2_Setup_1.0.16.exe.part1",
+  "v1.0.16/CDR_Analyzer_B2_Setup_1.0.16.exe.part2"
  ],
- "sha256": "b26c924d0f24af1d4a88583ea76a11034bca9f4126e85e358f10d7cc8c963db4",
- "size": 105389300
+ "sha256": "9b79cb9e35b89efa27f0755479f7b3f916773709223621cf7d0726a6467d625a",
+ "size": 105431046
 }
