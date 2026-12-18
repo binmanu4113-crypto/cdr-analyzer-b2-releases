@@ -1,18 +1,16 @@
 {
- "version": "1.0.14",
+ "version": "1.0.15",
  "date": "18/12/2569",
  "notes": [
-  "ส่งต่อข้อมูลแบบใหม่: ส่งเฉพาะที่แก้ ผ่าน Google Drive",
-  "แอดมินเพิ่มผู้รับได้ ผู้รับได้ข้อมูลของทุกคนรวมแอดมิน",
-  "หน้าศูนย์รับ-ส่งข้อมูล ดูสมาชิก กุญแจรับ และประวัติรับ",
-  "ทุกเครื่องควรอัปเดตเป็นรุ่นนี้พร้อมกัน"
+  "คลีนข้อความบอท: อ่านส่วน [---พร้อมเพย์---] ได้ ใส่ชื่อที่ผูกในช่อง PromptPay",
+  "คลีนข้อความบอท: พัสดุแบบ [ ผู้ส่ง ] ใส่ชื่อผู้ส่งและที่อยู่ในช่องพัสดุ"
  ],
- "file": "CDR_Analyzer_B2_Setup_1.0.14.exe",
+ "file": "CDR_Analyzer_B2_Setup_1.0.15.exe",
  "parts": [
-  "v1.0.14/CDR_Analyzer_B2_Setup_1.0.14.exe.part0",
-  "v1.0.14/CDR_Analyzer_B2_Setup_1.0.14.exe.part1",
-  "v1.0.14/CDR_Analyzer_B2_Setup_1.0.14.exe.part2"
+  "v1.0.15/CDR_Analyzer_B2_Setup_1.0.15.exe.part0",
+  "v1.0.15/CDR_Analyzer_B2_Setup_1.0.15.exe.part1",
+  "v1.0.15/CDR_Analyzer_B2_Setup_1.0.15.exe.part2"
  ],
- "sha256": "cf678f2896c0a16f35b862f9ec0aa5b2292dd7dbf794c29548e001ffc12de848",
- "size": 105385752
+ "sha256": "b26c924d0f24af1d4a88583ea76a11034bca9f4126e85e358f10d7cc8c963db4",
+ "size": 105389300
 }
