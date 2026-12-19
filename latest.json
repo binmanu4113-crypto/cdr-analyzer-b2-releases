@@ -1,16 +1,16 @@
 {
- "version": "1.0.18",
+ "version": "1.0.19",
  "date": "19/12/2569",
  "notes": [
-  "ใบสั่งจราจรในผัง i2 และ PowerPoint: กรอบข้อมูลแสดง 3 ใบล่าสุด + และอีก N ใบ",
-  "PowerPoint หลายหน้ามีตารางใบสั่งจราจรครบทุกใบ"
+  "สีไฮไลต์เข้มมาตรฐาน 5 สี (แดง น้ำเงิน เหลือง ฟ้า ส้ม) + ตัวอักษรขาวบนสีเข้ม",
+  "แฟ้มบุคคล: ใบสั่งจราจรเป็นข้อ 9 ต่อจากหมายจับ"
  ],
- "file": "CDR_Analyzer_B2_Setup_1.0.18.exe",
+ "file": "CDR_Analyzer_B2_Setup_1.0.19.exe",
  "parts": [
-  "v1.0.18/CDR_Analyzer_B2_Setup_1.0.18.exe.part0",
-  "v1.0.18/CDR_Analyzer_B2_Setup_1.0.18.exe.part1",
-  "v1.0.18/CDR_Analyzer_B2_Setup_1.0.18.exe.part2"
+  "v1.0.19/CDR_Analyzer_B2_Setup_1.0.19.exe.part0",
+  "v1.0.19/CDR_Analyzer_B2_Setup_1.0.19.exe.part1",
+  "v1.0.19/CDR_Analyzer_B2_Setup_1.0.19.exe.part2"
  ],
- "sha256": "9d019271178aa6068e2765d88a9ae74480587dd4765a521937f4b24c109507ba",
- "size": 105447975
+ "sha256": "c2291d7e769e4a6bb15af2f72374d769c901b7e89c5994937d5d3875ec0975c5",
+ "size": 105446816
 }
