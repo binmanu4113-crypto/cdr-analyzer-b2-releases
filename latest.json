@@ -1,18 +1,16 @@
 {
- "version": "1.0.17",
- "date": "18/12/2569",
+ "version": "1.0.18",
+ "date": "19/12/2569",
  "notes": [
-  "เมนูใบสั่งจราจร (วางข้อความ / PDF / ภาพ / กรอกเอง)",
-  "คดีอาญานำเข้า Excel สรุปข้อหา 3 ช่อง",
-  "หมายจับ 4 ช่อง + วางข้อความแยกช่อง",
-  "เบอร์จดทะเบียนจากถังและข้อความบอท (มือถือ + เน็ตบ้าน)"
+  "ใบสั่งจราจรในผัง i2 และ PowerPoint: กรอบข้อมูลแสดง 3 ใบล่าสุด + และอีก N ใบ",
+  "PowerPoint หลายหน้ามีตารางใบสั่งจราจรครบทุกใบ"
  ],
- "file": "CDR_Analyzer_B2_Setup_1.0.17.exe",
+ "file": "CDR_Analyzer_B2_Setup_1.0.18.exe",
  "parts": [
-  "v1.0.17/CDR_Analyzer_B2_Setup_1.0.17.exe.part0",
-  "v1.0.17/CDR_Analyzer_B2_Setup_1.0.17.exe.part1",
-  "v1.0.17/CDR_Analyzer_B2_Setup_1.0.17.exe.part2"
+  "v1.0.18/CDR_Analyzer_B2_Setup_1.0.18.exe.part0",
+  "v1.0.18/CDR_Analyzer_B2_Setup_1.0.18.exe.part1",
+  "v1.0.18/CDR_Analyzer_B2_Setup_1.0.18.exe.part2"
  ],
- "sha256": "232e8b79b55447becf2f9c1a8a359ed8496f75baecd3431a39bcd64d908504db",
- "size": 105517285
+ "sha256": "9d019271178aa6068e2765d88a9ae74480587dd4765a521937f4b24c109507ba",
+ "size": 105447975
 }
