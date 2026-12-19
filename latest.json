@@ -1,16 +1,16 @@
 {
- "version": "1.0.19",
+ "version": "1.0.20",
  "date": "19/12/2569",
  "notes": [
-  "สีไฮไลต์เข้มมาตรฐาน 5 สี (แดง น้ำเงิน เหลือง ฟ้า ส้ม) + ตัวอักษรขาวบนสีเข้ม",
-  "แฟ้มบุคคล: ใบสั่งจราจรเป็นข้อ 9 ต่อจากหมายจับ"
+  "แคป ทร.14: หาช่องข้อมูลเจอแม้จอ Windows ตั้งขยาย 125%/150% หรือซูมหน้าเว็บต่ำกว่า 100%",
+  "แฟ้มบุคคล: แถบคนที่กำลังกรอก (รูป ชื่อ 13 หลัก ที่อยู่) ติดด้านบน + ปุ่มหน้าข้อมูลบุคคลนี้"
  ],
- "file": "CDR_Analyzer_B2_Setup_1.0.19.exe",
+ "file": "CDR_Analyzer_B2_Setup_1.0.20.exe",
  "parts": [
-  "v1.0.19/CDR_Analyzer_B2_Setup_1.0.19.exe.part0",
-  "v1.0.19/CDR_Analyzer_B2_Setup_1.0.19.exe.part1",
-  "v1.0.19/CDR_Analyzer_B2_Setup_1.0.19.exe.part2"
+  "v1.0.20/CDR_Analyzer_B2_Setup_1.0.20.exe.part0",
+  "v1.0.20/CDR_Analyzer_B2_Setup_1.0.20.exe.part1",
+  "v1.0.20/CDR_Analyzer_B2_Setup_1.0.20.exe.part2"
  ],
- "sha256": "c2291d7e769e4a6bb15af2f72374d769c901b7e89c5994937d5d3875ec0975c5",
- "size": 105446816
+ "sha256": "4f0a6f7803b4abac904d56b1ce4f39ab7fa74da235ef97da0b2fa8304ea0e9a7",
+ "size": 105453121
 }
