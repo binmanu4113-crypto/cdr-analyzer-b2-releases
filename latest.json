@@ -1,18 +1,16 @@
 {
- "version": "1.0.27",
+ "version": "1.0.28",
  "date": "20/12/2569",
  "notes": [
-  "เวลาในคอลัมน์ CDR เป็นเวลาไทยเสมอ ไม่บวก/ลบชั่วโมง",
-  "แถบหัวหน้า CDR บางบรรทัดเดียว ค้างพร้อมแท็บ แสดงแค่เครือข่าย + เบอร์",
-  "ปุ่ม PowerPoint บนแถบต่อจากรายงาน PDF",
-  "กล่องตัวเลขสรุปอยู่บนสุดของหน้าสรุป"
+  "เปิดหน้า CDR จากคลังเร็วขึ้น (อ่านไฟล์ Excel เร็วขึ้นราว 7 เท่า)",
+  "เปิดจากคลังวาดหน้าสรุปรอบเดียว"
  ],
- "file": "CDR_Analyzer_B2_Setup_1.0.27.exe",
+ "file": "CDR_Analyzer_B2_Setup_1.0.28.exe",
  "parts": [
-  "v1.0.27/CDR_Analyzer_B2_Setup_1.0.27.exe.part0",
-  "v1.0.27/CDR_Analyzer_B2_Setup_1.0.27.exe.part1",
-  "v1.0.27/CDR_Analyzer_B2_Setup_1.0.27.exe.part2"
+  "v1.0.28/CDR_Analyzer_B2_Setup_1.0.28.exe.part0",
+  "v1.0.28/CDR_Analyzer_B2_Setup_1.0.28.exe.part1",
+  "v1.0.28/CDR_Analyzer_B2_Setup_1.0.28.exe.part2"
  ],
- "sha256": "4b06740938ce087b06e06dddf44207bd18cfd360bbd5eb9a603a1bfade0a0216",
- "size": 105485541
+ "sha256": "aceadc76f9bd611267517b159c9f3306c7f3266a2260f5ab04ccc2837046a114",
+ "size": 105489170
 }
