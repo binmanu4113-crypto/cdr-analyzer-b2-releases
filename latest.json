@@ -1,16 +1,17 @@
 {
- "version": "1.0.38",
+ "version": "1.0.39",
  "date": "22/12/2569",
  "notes": [
-  "ไฮไลต์สีของเบอร์เป็นป้ายสีอ่อน ขอบเข้ม แบบเดียวกันทุกหน้า",
-  "ปุ่มลอย ค้นหา + ไฮไลต์ กลับเข้ามาในจอเองเมื่อเปิดในหน้าต่างที่เล็กกว่าเดิม"
+  "แท็บช่วงเดินทาง: แสดงแบบยาว เห็นครบทุกคอลัมน์ หัวตารางและรายการทริปติดอยู่บนจอตอนเลื่อน",
+  "สีที่โปรแกรมใส่ให้เบอร์ (เหลือง ชมพู ส้ม แดง) เป็นป้ายแบบเดียวกับที่ไฮไลต์เอง",
+  "แก้ช่องขาวหลังป้ายเบอร์ในแถวที่มีสี"
  ],
- "file": "CDR_Analyzer_B2_Setup_1.0.38.exe",
+ "file": "CDR_Analyzer_B2_Setup_1.0.39.exe",
  "parts": [
-  "v1.0.38/CDR_Analyzer_B2_Setup_1.0.38.exe.part0",
-  "v1.0.38/CDR_Analyzer_B2_Setup_1.0.38.exe.part1",
-  "v1.0.38/CDR_Analyzer_B2_Setup_1.0.38.exe.part2"
+  "v1.0.39/CDR_Analyzer_B2_Setup_1.0.39.exe.part0",
+  "v1.0.39/CDR_Analyzer_B2_Setup_1.0.39.exe.part1",
+  "v1.0.39/CDR_Analyzer_B2_Setup_1.0.39.exe.part2"
  ],
- "sha256": "1ef9dce5ffe2febaaef216c5c9d83970e43f52a652c33eb8ffced3c4bfb2029b",
- "size": 105965118
+ "sha256": "89d2f42a595ade69701a8b23a548effe770bcc1be7a7ce1af70e2f2987df11d1",
+ "size": 105957079
 }
